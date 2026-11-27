@@ -1,10 +1,10 @@
 :root {
-  --forest: #1c3a2a;
-  --cream: #f8f5ef;
-  --peri: #cdd7f8;
-  --terra: #d97757;
-  --ink: #17281e;
-  --border: #dcd5c7;
+  --forest: #102542;
+  --cream: #f4f7fb;
+  --peri: #dbeafe;
+  --terra: #d95d39;
+  --ink: #0f172a;
+  --border: #d1dce8;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--cream); color: var(--ink); line-height: 1.6; }
